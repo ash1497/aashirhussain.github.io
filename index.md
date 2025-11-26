@@ -50,6 +50,16 @@ I thrive at the intersection of <strong>applications, data, and hardware systems
 <hr class="hr"/>
 
 ## Experience
+### Vector Institute — Data Specialist <span class="meta">Nov 2025 – Present</span>
+-Leading data procurement for the Use Case Catalog Project, consolidating AI initiatives into a unified reference system for internal and external stakeholders; providing weekly updates to the Director of Innovation.
+-Developing LLM-powered extraction pipelines to convert unstructured project documentation into standardized formats, and analyzing use cases to ensure data consistency, completeness, and validity.
+-Contributing to the refinement of templates, taxonomies, and ingestion workflows, and supporting the planning of the catalog’s database architecture and web-interface design.
+
+### KPM Power Inc. — Systems Validation Technician <span class="meta">Mar 2022 – Oct 2025</span>
+-Conduct software validation on embedded monitoring systems, identifying and resolving over 7 critical defects prior to deployment, significantly improving reliability and reducing failure rates.
+-Oversee daily production line operations, including workforce coordination, quality assurance, and machine upkeep to maintain high output and operational efficiency.
+-Collaborate with software engineers to resolve system-level technical issues and work closely with process engineers to streamline manufacturing workflows and reduce bottlenecks.
+
 ### STYLA — Mobile Application Developer <span class="meta">Nov 2024 – Apr 2025</span>
 - Shipped a cross-platform app (iOS/Android) with <strong>Flutter</strong> (MVVM), released to app stores.
 - Implemented secure auth/media with <strong>AWS Cognito</strong>, <strong>CloudFront</strong>, and <strong>API Gateway</strong>.
@@ -69,12 +79,6 @@ I thrive at the intersection of <strong>applications, data, and hardware systems
 - Built unit tests for a voice cloning/translation service (<strong>Node.js</strong>).
 - Curated datasets; trained classifiers with ~<strong>98.6% accuracy</strong>.
 - Integrated synthetic voice workflows to reduce costs.
-
-### KPM Power Inc. — Hardware Assembler (Line Lead) <span class="meta">Mar 2022 – Present</span>
-- Built and validated <strong>BMS harnesses</strong> to <strong>IPC</strong> standards; executed <strong>hi-pot</strong> and <strong>continuity</strong> testing to ensure compliance.
-- Performed <strong>software validation</strong> on embedded monitoring systems; identified and resolved <strong>7+ critical defects</strong> prior to deployment.
-- Collaborated on <strong>hardware/software integration</strong>, debugging issues across <strong>Raspberry Pi</strong>, test jigs, and firmware interfaces.
-- Coordinated line operations, trained junior techs, and documented procedures for consistent results.
 
 ### Canada Computers — Computer Technician <span class="meta">2017 – 2022</span>
 - Built custom desktops and performed diagnostics/repairs for clients.
@@ -96,5 +100,3 @@ Android logistics app with <strong>Jetpack Compose</strong> UI, <strong>Spring B
 
 <hr class="hr"/>
 
-## Closing
-I bring the versatility of a <strong>full-stack developer</strong>, the analytical rigor of an <strong>AI/ML engineer</strong>, and the practical problem-solving of an <strong>embedded systems technician</strong>. Let’s build impactful systems—end to end.
