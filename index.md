@@ -51,14 +51,14 @@ I thrive at the intersection of <strong>applications, data, and hardware systems
 
 ## Experience
 ### Vector Institute — Data Specialist <span class="meta">Nov 2025 – Present</span>
--Leading data procurement for the Use Case Catalog Project, consolidating AI initiatives into a unified reference system for internal and external stakeholders; providing weekly updates to the Director of Innovation.
--Developing LLM-powered extraction pipelines to convert unstructured project documentation into standardized formats, and analyzing use cases to ensure data consistency, completeness, and validity.
--Contributing to the refinement of templates, taxonomies, and ingestion workflows, and supporting the planning of the catalog’s database architecture and web-interface design.
+- Leading data procurement for the Use Case Catalog Project, consolidating AI initiatives into a unified reference system for internal and external stakeholders; providing weekly updates to the Director of Innovation.
+- Developing LLM-powered extraction pipelines to convert unstructured project documentation into standardized formats, and analyzing use cases to ensure data consistency, completeness, and validity.
+- Contributing to the refinement of templates, taxonomies, and ingestion workflows, and supporting the planning of the catalog’s database architecture and web-interface design.
 
 ### KPM Power Inc. — Systems Validation Technician <span class="meta">Mar 2022 – Oct 2025</span>
--Conduct software validation on embedded monitoring systems, identifying and resolving over 7 critical defects prior to deployment, significantly improving reliability and reducing failure rates.
--Oversee daily production line operations, including workforce coordination, quality assurance, and machine upkeep to maintain high output and operational efficiency.
--Collaborate with software engineers to resolve system-level technical issues and work closely with process engineers to streamline manufacturing workflows and reduce bottlenecks.
+- Conduct software validation on embedded monitoring systems, identifying and resolving over 7 critical defects prior to deployment, significantly improving reliability and reducing failure rates.
+- Oversee daily production line operations, including workforce coordination, quality assurance, and machine upkeep to maintain high output and operational efficiency.
+- Collaborate with software engineers to resolve system-level technical issues and work closely with process engineers to streamline manufacturing workflows and reduce bottlenecks.
 
 ### STYLA — Mobile Application Developer <span class="meta">Nov 2024 – Apr 2025</span>
 - Shipped a cross-platform app (iOS/Android) with <strong>Flutter</strong> (MVVM), released to app stores.
